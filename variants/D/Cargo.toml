@@ -1,0 +1,12 @@
+[package]
+name = "cornell_pathtracer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+png = "0.18.1"
+rayon = "1.12.0"
+
+[profile.release]
+opt-level = 3
+debug = false
